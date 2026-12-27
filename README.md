@@ -2,7 +2,7 @@
 
 Juego para adultos creado por Jose Antonio Morales Tomás.
 
-Luna, una bailarina adulta de piel negra y pelo rizado, actúa en un club nocturno con luces de neón, barra vertical, escenario y público en silueta. Es un baile sensual, sin desnudo explícito.
+Luna, una bailarina adulta de piel negra, pelo afro rizado voluminoso y curvas marcadas —pecho y culo grandes, cintura estrecha y traje de baile sensual brillante—, actúa en un club nocturno con luces de neón, barra vertical, escenario y público en silueta. Es un baile sensual, sin desnudo explícito.
 
 ## Cómo se juega
 
@@ -21,6 +21,7 @@ Si te quedas sin saldo, puedes recargar 200€ del juego. Tu récord de propinas
 ## Características
 
 - Escena animada en canvas: neón, focos, barra brillante, escenario y público.
+- Luna con pelo afro rizado voluminoso, curvas marcadas y balanceo de cadera en todos sus bailes.
 - Música rítmica generada en el propio juego, con interruptor de sonido.
 - Vibración suave al dar propina.
 - App instalable desde la web (PWA), sin Google Play.
