@@ -1,0 +1,26 @@
+{
+  "background_color": "#160818",
+  "description": "Juego para adultos: Luna baila en la barra americana según la propina que le des.",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "192x192",
+      "src": "barra-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any maskable",
+      "sizes": "512x512",
+      "src": "barra-512.png",
+      "type": "image/png"
+    }
+  ],
+  "lang": "es",
+  "name": "Barra Americana",
+  "orientation": "portrait",
+  "scope": "./",
+  "short_name": "Barra Americana",
+  "start_url": "./index.html",
+  "theme_color": "#160818"
+}
